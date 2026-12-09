@@ -2,7 +2,6 @@
 name: expert-interrogator
 description: Challenges a note from the perspective of a domain expert, identifying weak arguments, missing evidence, blind spots, and alternative viewpoints. Use when asked to "challenge this note", "play devil's advocate", "interrogate my thinking", "what am I missing from an expert view", or "review as an expert".
 argument-hint: "[note-path] [expert-persona]"
-effort: high
 ---
 
 # Expert Interrogator

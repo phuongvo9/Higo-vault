@@ -28,7 +28,7 @@ Ask, in one message:
 2. What's your current understanding level (beginner / intermediate / advanced)?
 3. What do you want to be able to do with this knowledge?
 
-Use the Ask User Question tool for this if it fits; otherwise ask directly.
+Ask this as one compact question (an interactive question prompt if your agent has one).
 
 ---
 

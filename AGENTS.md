@@ -65,7 +65,7 @@ grep -rn '\[\[' --include='*.md' .             # inspect internal-link usage
 ```
 Open edited notes in Obsidian to confirm headings, Bases views, and `[[wikilinks]]` resolve cleanly. Do not hand-edit generated workspace state unless necessary.
 
-## Skills (in `.agents/skills/`)
+## Skills (in `.agents/skills/`, shared with Claude Code via `.claude/skills` symlink)
 | When | Skill |
 |---|---|
 | Write correct Obsidian syntax (callouts, embeds, properties) | `obsidian-markdown` |
@@ -85,3 +85,15 @@ Open edited notes in Obsidian to confirm headings, Bases views, and `[[wikilinks
 | Sort `00 Inbox/` | `vault-triage` |
 | Health check, broken links, new hubs | `vault-health-auditor`, `vault-broken-link-fixer`, `auto-moc-updater` |
 | Make a new skill | `create-skill` |
+| Commit + push only the files this task touched, after updating the client's STATE.md | `vault-commit` |
+| Reconcile open loops across STATE.md files and recent work notes | `open-loop-closer` |
+| Log a decision with expected outcome, confidence and review date | `decision-ledger` |
+| Brief yourself before a task, meeting or client call | `before-you-start` |
+| Ask "what did we do on X / when did Y change" from git history | `git-history-query` |
+| Create or edit any note with correct frontmatter, folder and links | `vault-note-author` |
+| Turn a finished event, crisis or repeated procedure into a playbook/runbook | `incident-to-runbook` |
+| Make a Marp slide deck from notes | `marp-slide-author` |
+| Combine Markdown files into one printable file | `markdown-print-compiler` |
+| PR work coach: morning Top 3, evening check, decide, weekly review | `coach` |
+
+Skills are written agy-first: frontmatter `name` + `description` only, tool-neutral wording, Gmail/Drive/Docs through agy's readonly plugin commands.

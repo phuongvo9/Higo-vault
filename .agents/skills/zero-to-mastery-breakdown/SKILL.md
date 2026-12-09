@@ -18,7 +18,7 @@ metadata:
 
 > **CRITICAL — read before doing anything else.**
 
-1. **Read every source in full before writing a single line.** Excerpt-reading is how contradictions get missed. In Mode A, if the sources exceed comfortable context, delegate full reads to a subagent and work from its extraction — never skim and never summarize from partial reads.
+1. **Read every source in full before writing a single line.** Excerpt-reading is how contradictions get missed. In Mode A, if the sources exceed comfortable context, delegate full reads to a subagent if your agent supports it (otherwise read the sources in chunks and keep a running extraction note) and work from the extraction — never skim and never summarize from partial reads.
 2. **Never silently resolve a contradiction.** If two sources disagree on a date, a number, or a cause, put both versions in the document and log the disagreement in the Open Questions register (Step 1, task N+1). Picking a winner without evidence is fabrication.
 3. **Caveats travel with their headline claim.** A metric that improved but has a known exception gets reported *with* the exception, in the same section — never stripped out for a cleaner-sounding story.
 4. **Never auto-generate a `reflection`.** If the target folder uses a frontmatter `type:` field, the output is `type: practice` unless it is synthesizing the user's own lived experience, decisions, or conversations — that distinction belongs to the human, not to this skill.
@@ -45,7 +45,7 @@ This skill's lane is specifically: **take a reader from zero to verified underst
 
 **Mode detection:** if `subject` resolves to an existing file or folder path, this is **Mode A** (synthesize from sources). Otherwise it's **Mode B** (explain a topic from general knowledge).
 
-**Mode A only — read everything first.** Before asking the user anything, read every source file in full (delegate to a subagent if the volume is large — see Rules #1). Do not go to the question step on a partial read; the questions below must be grounded in real gaps found in the material, not a generic checklist.
+**Mode A only — read everything first.** Before asking the user anything, read every source file in full (if the volume is large, delegate to a subagent if your agent supports it; otherwise read in chunks and keep a running extraction note — see Rules #1). Do not go to the question step on a partial read; the questions below must be grounded in real gaps found in the material, not a generic checklist.
 
 **Then ask the user** (ask up to 4 questions in one message — these change the document's shape and should not be defaulted silently):
 
@@ -158,7 +158,7 @@ Every chapter from 1 through N+1 carries the comprehension-check + Tóm tắt pa
 
 ## Common issues
 
-**Sources exceed comfortable context (Mode A):** delegate full reads to a subagent and work from its complete extraction — never skim the raw files yourself to save time; a skimmed contradiction is a contradiction that ends up silently resolved.
+**Sources exceed comfortable context (Mode A):** delegate full reads to a subagent if your agent supports it (otherwise read the sources in chunks and keep a running extraction note) and work from the complete extraction — never skim the raw files yourself to save time; a skimmed contradiction is a contradiction that ends up silently resolved.
 
 **Sources contradict on a load-bearing fact:** both versions go in the body where relevant, the disagreement goes in the Open Questions register — never pick one silently, even if one source seems more authoritative.
 

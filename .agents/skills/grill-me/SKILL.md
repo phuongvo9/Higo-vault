@@ -24,7 +24,7 @@ argument-hint: "[plan-description-or-note-path]"
 - **Never accept vague answers.** If the user says "it should be fine", ask what makes it fine and what would break it.
 - **Walk the decision tree depth-first.** Resolve dependencies before moving to siblings. Do not jump around randomly.
 - **Provide your recommended answer for every question** before asking the user to confirm or push back. This keeps momentum.
-- **Prefer the Ask User Question tool** to collect answers interactively. Do not fire all questions in a wall of text.
+- **Ask one compact question at a time** (use an interactive question prompt if your agent has one). Do not fire all questions in a wall of text.
 - **If a question can be answered by exploring the codebase or vault, explore first** — do not ask the user for something you can find yourself.
 - **Stop a branch only when** the decision is fully resolved with: chosen option, rationale, and known trade-offs documented.
 - **Never skip a branch** because it seems obvious. State your assumption and ask for confirmation.
@@ -47,7 +47,7 @@ Build a mental decision tree. Identify the root node (the most fundamental unres
 
 ## Step 2 — Start with the root decision
 
-Use the Ask User Question tool to ask about the root decision first.
+Ask about the root decision first.
 
 Format for each question:
 

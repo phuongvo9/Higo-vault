@@ -1,6 +1,6 @@
 ---
 name: teach
-description: Socratic teaching loop for any Claude Code session — quiz yourself on what actually happened, confirm mastery item by item, and don't finish until everything's locked in
+description: Socratic teaching loop for any agent session (agy or Claude Code) — quiz yourself on what actually happened, confirm mastery item by item, and don't finish until everything's locked in
 ---
 
 > **Credit:** Original "Learn Quiz" prompt by **Suzanne** (Anthropic), shared by [@trq212](https://x.com/trq212/status/2061545633560010826). Wrapped here with session sourcing, checklist tracking, and incremental mastery confirmation.
@@ -24,7 +24,7 @@ Work incrementally. Confirm mastery of each concept before moving on. Update the
 ## Step 1: Source Resolution
 
 ### Topic mode (no file path given)
-1. Search session JSONL files for the topic using grep across `~/.claude/projects/`
+1. Search past session transcripts for the topic: agy keeps them under `~/.gemini/antigravity/conversations/` (and `conversation_summaries.db`); Claude Code under `~/.claude/projects/`. If neither is readable, ask the user to summarise what happened.
 2. Rank by recency (most recently modified first)
 3. Extract the key narrative:
    - Pull assistant messages that describe findings, decisions, conclusions

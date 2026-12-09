@@ -75,3 +75,7 @@ AGY_UNATTENDED=1 /Users/phuong.vohuy/.local/bin/agy -r <CONVERSATION_ID> -p "...
 ## STATE per project
 
 Follow the `STATE per project` section of `AGENTS.md`: read `20 Work/Projects/<Client>/STATE.md` at session start, and update it (plus `modified:`) before every commit so git always holds the latest progress.
+
+## Skills
+
+Vault skills live in `.agents/skills/` (agy-first) and are exposed to Claude Code through the `.claude/skills` symlink — edit them only in `.agents/skills/`. In this vault, always commit and push after verified work (see `.agents/skills/vault-commit/SKILL.md`).
