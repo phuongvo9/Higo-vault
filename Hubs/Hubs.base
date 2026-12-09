@@ -1,0 +1,62 @@
+filters:
+  and:
+    - file.ext == "md"
+    - type != "hub"
+properties:
+  type:
+    displayName: Type
+  tags:
+    displayName: Tags
+  hub:
+    displayName: Hub
+  modified:
+    displayName: Modified
+views:
+  - type: table
+    name: Work
+    filters:
+      or:
+        - file.hasLink("Work")
+        - file.inFolder("20 Work")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - hub
+      - tags
+      - modified
+  - type: table
+    name: Study
+    filters:
+      or:
+        - file.hasLink("Study")
+        - file.inFolder("10 Study")
+    order:
+      - file.name
+      - type
+      - tags
+      - modified
+  - type: table
+    name: Reading
+    filters:
+      or:
+        - file.hasLink("Reading")
+        - file.inFolder("30 Reading")
+    order:
+      - file.name
+      - type
+      - source
+      - tags
+      - modified
+  - type: table
+    name: Inbox
+    filters:
+      and:
+        - file.inFolder("00 Inbox")
+    order:
+      - file.name
+      - type
+      - tags
+      - file.mtime
