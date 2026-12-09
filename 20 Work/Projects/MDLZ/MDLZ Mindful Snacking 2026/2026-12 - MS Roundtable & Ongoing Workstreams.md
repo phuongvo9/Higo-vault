@@ -1,6 +1,6 @@
 ---
 date: 2026-12-03T20:51
-modified: 2026-12-07
+modified: 2026-12-09
 type: project
 tags:
   - mdlz
@@ -46,6 +46,16 @@ Theo dõi triển khai các hạng mục đang chạy của chiến dịch [[MDL
 ### 4. PO bài VietnamNews / Roundtable (`1a1a5fde6749b559`)
 - [[Hang Pham]] đã nhắc [[Buu To Gia]] về báo giá đóng mộc gửi từ 04/11 nhưng chưa nhận được PO. Ngày 02/12 Bửu báo đang kiểm tra lại.
 
+## 🗓️ Cập nhật 08–09/12 (sau sự kiện)
+- **07/12 (trước sự kiện)** (`1a1a0a94bcb9278a`): [[Cathy Pham]] gửi **Slide V4** (thêm slide Global leader của chị Liên; slide intro tự chuyển sau 3', slide VB sau 1'). TCBC cập nhật quote mới của chị Liên; [[Buu To Gia]] lưu ý số liệu phải khớp report SOS, bản tiếng Việt dịch còn cứng, quote của Vaibhav chưa sát; [[Louise Phan]] đã chỉnh 2 bản Anh – Việt cho khớp trước khi in.
+- **Chi phí** (`1a2503c056361ac3`, 07/12): [[Cathy Pham]] chốt mọi PO/payment của MS Roundtable tính vào dự án **IN24-3282 – PR campaign for Mooncake 2026**, không tính vào PO MS Snacking.
+- **08/12 – Sự kiện đã diễn ra.** [[Hanh Phan|Hạnh]] gửi bản rã băng cho [[Louise Phan]] (`1a254c49f4bdbaa6`), xem [[2026-12-08 - MS Roundtable Transcript]] và [[2026-12-08 - MS Roundtable Transcript (Clean & Translated)]]. [[Louise Phan]] gửi [[Buu To Gia]] 2 bản transcript (`1a254ff5c6b79b21`): bản Full (thêm 3 câu hỏi cuối) và bản gửi phóng viên chỉ giữ phần MS; đồng thời gửi TCBC bổ sung thông tin global & local leader + folder hình (`1a23ad4f5dc1a05e`).
+- **09/12 – TCBC final** (`1a23ad4f5dc1a05e`): [[Buu To Gia]] gửi *MDLZ_MS 2026_Press release (Eng/Viet) 9 Dec*, 3 lựa chọn ảnh VB, link handbook mới (ENG/VIET FINAL-NEW). Bửu yêu cầu: kiểm tra 2 bản nhất quán và số liệu khớp SOS & MS toolkit; gửi **timeline lên bài dự kiến** của các báo; khuyến khích báo chí share **quiz MS** ([[Cathy Pham]] tạo link track).
+- **09/12 – Transcript** (`1a254ff5c6b79b21`): Bửu highlight các ý mạnh, sửa nhẹ, yêu cầu bỏ các câu ngoài chủ đề MS; lưu ý bản tiếng Việt là văn nói, không copy nguyên văn vào bài. Ưu tiên: (1) bài **Q&A cho VietnamNews** – báo timeline 1st draft; (2) bài **tiếng Việt kèm quote cho Nhịp Cầu Đầu Tư**.
+- **09/12 – Follow-up phóng viên** (`1a259d1ed8dd7eca`): [[Louise Phan]] giao [[Huong Le]] gửi 5 phóng viên TCBC Anh – Việt final (khác bản in đã phát 08/12), transcript, Photos for Release, Hình lưu niệm; xin phóng viên cho MDLZ fact-check trước khi đăng; **chỉ mass release sau khi 4 báo (trừ VietnamNews) đã lên bài**; chị Ngân (VietnamNews) gửi 1st draft sớm. [[Hanh Phan|Hạnh]] gửi transcript bản đã sửa (xanh = sửa theo Bửu, vàng = ý cần nhấn mạnh); Thư cho share ngay, chị sẽ review trực tiếp trên bài. Hạnh gửi Hương 2 link Drive (folder phóng viên + folder mass release); Thư quyết định giữ folder mass release, sẽ bổ sung tài liệu sau.
+- **Talkshow MS** (`1a24013c84a95a7f`, 09/12): Thư (Nguyễn Ngọc Anh Thư) gửi video flow; [[Cathy Pham]] yêu cầu làm demo frame graphic/text trước khi quay; [[Louise Phan]] yêu cầu làm lại wording/mood gần giới trẻ, khác hẳn năm ngoái, và xem lại phân bổ distribution (trang nào clip full/clip ngắn, có photo post không).
+- **PO bài VietnamNews** (`1a1a5fde6749b559`): chưa có cập nhật mới sau 02/12.
+
 ---
 
 ## 🔗 Tài liệu & Link tham chiếu
@@ -56,13 +66,23 @@ Theo dõi triển khai các hạng mục đang chạy của chiến dịch [[MDL
 - [Opening Slide Folder](https://drive.google.com/drive/folders/16cvU4idl8qED-mOdMQC4Tmm6R1kBUgO9?usp=drive_link) · [Interpreter Profile](https://drive.google.com/file/d/1wOgDintJckEMcT4xfpe1eEPCJ4D-Xe2R/view?usp=drive_link)
 - [MS Handbook Drive Folder](https://drive.google.com/drive/folders/1XMWXNmlXFel2wwvodQvD3AL4WTb-FjdP?usp=drive_link) · [Handbook EN PDF](https://www.mondelezinternational.com/assets/Country/Vietnam/Handbook-design-Eng.pdf) · [Handbook VI PDF](https://www.mondelezinternational.com/assets/Country/Vietnam/Handbook-design-Viet.pdf)
 - [Quiz Demo (yoursnacksona)](https://yoursnacksona.com/ket-qua/NIY-TPwmjn68SfeC)
+- Press Release Final 9 Dec: [Eng](https://drive.google.com/file/d/1xFyOH7U2LoHHaAf64micHLwbidW6Wm59/view) · [Viet](https://drive.google.com/file/d/1ue4LbdzS9WXloVaoUpz6woxmCn-r1RKt/view)
+- [261208_MS Roundtable Transcript](https://drive.google.com/file/d/1TpAREUiXUkJuTiCIeSZ5_gH8v0xyI5Y8/view) · [Photos for Release](https://drive.google.com/file/d/1g16Izt6utQQYeVcZKPiLv4HWAdQ_NlEQ/view) · [Hình lưu niệm](https://drive.google.com/file/d/1cPMeyDPO6JkRlpewnq8k40OedodKMT15/view)
+- [Folder gửi phóng viên](https://drive.google.com/drive/folders/1ugCjN-oANFhToyzySM85TFbcLxuVwPbe) · [Folder mass release](https://drive.google.com/drive/folders/1FjX2H2bAxR-0al9snmdOleytWBHr3js4)
+- Handbook FINAL-NEW: [ENG](https://www.mondelezinternational.com/assets/Country/Vietnam/MDLZ-handbook-design-ENG-FINAL-NEW.pdf) · [VIET](https://www.mondelezinternational.com/assets/Country/Vietnam/MDLZ-handbook-design%20-VIET-FINAL-NEW.pdf) (thay cho link handbook cũ)
 
-## ✅ Next Steps (Cập nhật 07/12)
+## ✅ Next Steps (Cập nhật 09/12)
 - [x] Chốt cấu trúc opening slide với [[Buu To Gia]] (Slide V3 — 2 slide) và người làm time keeper ([[Louise Phan]]).
 - [x] Điền form đăng ký nhân sự/thiết bị phiên dịch gửi [[Buu To Gia]].
 - [x] Hẹn và nhắc lịch xong với 5 phóng viên (`07/12`).
-- [ ] **Khẩn hôm nay (07/12):** Nhắc [[Buu To Gia]] confirm **Press Release final** (kèm Drive ảnh + hyperlink Handbook Anh–Việt) và chuyển gấp cho [[Hang Pham]] in kịp **media kit** (cùng standee) trước sáng mai.
-- [ ] **Hôm nay (07/12):** Hoàn thiện **Translator Brief** theo 4 comment của [[Louise Phan]] + cập nhật chi tiết VB không đeo tai nghe, rồi gửi **Translator Brief + TCBC & Q&A final** cho phiên dịch viên (nhắc có mặt **09:15** sáng mai).
-- [ ] **Hôm nay (07/12):** Xác nhận với [[Buu To Gia]] / [[Hang Pham]] thủ tục an ninh lễ tân tòa nhà Empress Tower cho 5 phóng viên + số tầng phòng họp; test & sạc sẵn **thiết bị ghi âm** (+ backup) và kiểm tra headset cho media.
-- [ ] **Sáng mai (08/12, 09:00–10:45):** Có mặt sớm đón/setup phiên dịch & headset cho 5 PV, điều phối buổi, ghi âm toàn bộ Q&A để sau buổi ra băng/transcript.
+- [x] **Khẩn hôm nay (07/12):** Nhắc [[Buu To Gia]] confirm **Press Release final** (kèm Drive ảnh + hyperlink Handbook Anh–Việt) và chuyển gấp cho [[Hang Pham]] in kịp **media kit** (cùng standee) trước sáng mai. — xong, sự kiện đã diễn ra 08/12
+- [x] **Hôm nay (07/12):** Hoàn thiện **Translator Brief** theo 4 comment của [[Louise Phan]] + cập nhật chi tiết VB không đeo tai nghe, rồi gửi **Translator Brief + TCBC & Q&A final** cho phiên dịch viên (nhắc có mặt **09:15** sáng mai). — xong, sự kiện đã diễn ra 08/12
+- [x] **Hôm nay (07/12):** Xác nhận với [[Buu To Gia]] / [[Hang Pham]] thủ tục an ninh lễ tân tòa nhà Empress Tower cho 5 phóng viên + số tầng phòng họp; test & sạc sẵn **thiết bị ghi âm** (+ backup) và kiểm tra headset cho media. — xong, sự kiện đã diễn ra 08/12
+- [x] **Sáng mai (08/12, 09:00–10:45):** Có mặt sớm đón/setup phiên dịch & headset cho 5 PV, điều phối buổi, ghi âm toàn bộ Q&A để sau buổi ra băng/transcript. — xong, sự kiện đã diễn ra 08/12
 - [ ] Follow up PO bài VietnamNews với [[Buu To Gia]].
+- [ ] Gửi [[Buu To Gia]] timeline lên bài dự kiến của 5 báo, gồm ngày 1st draft Q&A VietnamNews.
+- [ ] [[Huong Le]] lấy cam kết fact-check + ngày đăng từng báo; ưu tiên bài tiếng Việt kèm quote cho Nhịp Cầu Đầu Tư.
+- [ ] Kiểm tra folder phóng viên dùng TCBC bản 9 Dec + transcript đã sửa, và TCBC dùng link handbook FINAL-NEW.
+- [ ] Giữ folder mass release trống cho đến khi 4 báo (trừ VietnamNews) lên bài; khi mass release, cắt version `1000 words` và `300 words`.
+- [ ] Link track quiz MS cho báo chí ([[Cathy Pham]]).
+- [ ] Talkshow: chờ bản sửa wording/mood + distribution và demo frame graphic.

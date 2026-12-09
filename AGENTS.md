@@ -44,6 +44,13 @@ source: "https://…"   # optional: URL or [[note]] the content came from
 ## Work & Task Update Conventions
 - **Dự án release tin (Press Release / News Release)**: Mỗi khi cập nhật công việc hoặc lập checklist cho bất kỳ dự án nào có hạng mục **release tin**, luôn thêm/nhắc đầu việc **cắt các version `1000 words` và `300 words`** cho bài tin đó.
 
+## STATE per project
+- Mỗi khách hàng đang chạy có một `STATE.md` ở `20 Work/Projects/<Client>/STATE.md` (hiện có: `MDLZ`). Sections: Now / Next / Open loops / Decisions (last 10) / Shipped (last 10) / Pointers; ≤60 dòng.
+- **Bắt đầu phiên**: đọc `STATE.md` của khách hàng liên quan trước khi làm. Nếu `modified:` cũ hơn 7 ngày, xác nhận lại Now/Next với chủ vault.
+- **Trước mỗi commit**: cập nhật `STATE.md` (Now, Next, Open loops, Decisions, Shipped) và `modified:`, rồi commit cùng các note đã đổi.
+- Open loop: `- [ ] <việc> — <owner> — since YYYY-MM-DD — <link: mail subject / [[note]]>`. Decision: `- YYYY-MM-DD — <quyết định> — owner: <ai> — told: <ai, kênh nào>`.
+- Không link `STATE` bằng tên trần (nhiều file trùng tên); link tới note dự án thay vì vậy.
+
 ## Safety
 1. Never delete notes — move or rename only, and show a dry-run table first.
 2. Never edit `.obsidian/` without asking.
